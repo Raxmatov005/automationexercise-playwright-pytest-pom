@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+pytest_cache/
+playwright-report/
+allure-results/
+allure-report/
+artifacts/
